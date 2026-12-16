@@ -6,34 +6,32 @@
 <meta name="theme-color" content="#174b3b">
 <title>가평 애견동반 숙소 5곳 비교 · 2027년 3월 4~6일</title>
 <style>
-:root{font-size:22px;--ink:#172c25;--green:#174b3b;--line:#ccd6cd}
+:root{font-size:19px;--ink:#172c25;--green:#174b3b;--line:#ccd6cd}
 *{box-sizing:border-box}
 body{margin:0;background:#f6f5ee;color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
 button,input,select{font:inherit}
 button,a,input,select{touch-action:manipulation}
-button,.button{min-height:60px;border:2px solid var(--green);border-radius:12px;padding:12px 18px;background:#fff;color:var(--green);font-weight:700;cursor:pointer}
+button,.button{min-height:48px;border:2px solid var(--green);border-radius:12px;padding:9px 14px;background:#fff;color:var(--green);font-weight:700;cursor:pointer}
 a{color:#164d88;text-underline-offset:5px}
 .button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
 button:hover,.button:hover{background:#e7eee7}
 .primary{background:var(--green);color:#fff}
 .primary:hover{background:#23624c}
 :focus-visible{outline:4px solid #a95000;outline-offset:4px}
-header{background:var(--green);color:#fff;padding:34px 22px}
+header{background:var(--green);color:#fff;padding:26px 22px}
 .wrap{max-width:1000px;margin:auto}
-h1{font-size:1.8rem;line-height:1.4;margin:8px 0 20px}
-h2{font-size:1.35rem;line-height:1.5;margin:0 0 14px}
+h1{font-size:1.65rem;line-height:1.4;margin:8px 0 16px}
+h2{font-size:1.3rem;line-height:1.5;margin:0 0 12px}
 h3{font-size:1.05rem;margin:16px 0 6px}
 p{margin:8px 0 16px}
-.trip,.toolbar,.actions,.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.trip,.toolbar,.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .trip span{border:1px solid #aec7b7;border-radius:10px;padding:8px 14px}
 main{padding:24px 18px 45px}
-.panel,.stay{background:#fff;border:2px solid var(--line);border-radius:18px;padding:24px;margin-bottom:22px}
+.panel,.stay{background:#fff;border:2px solid var(--line);border-radius:18px;padding:20px;margin-bottom:18px}
 .warning{background:#fff2d9;border-color:#b87915}
 .muted{color:#455b50}
 .small{font-size:.88rem}
 .toolbar{margin-bottom:22px}
-.filters label{display:flex;flex-direction:column;gap:6px;flex:1;min-width:180px}
-input,select{width:100%;min-height:60px;border:2px solid #617568;border-radius:10px;background:#fff;color:var(--ink);padding:10px}
 .badge{display:inline-block;background:#e4f0e8;color:#174b3b;border-radius:8px;padding:5px 10px;font-size:.88rem;font-weight:bold;margin:0 6px 8px 0}
 .badge.caution{background:#fff1d9;color:#714600}
 .badge.neutral{background:#edf0f4;color:#364458}
@@ -52,7 +50,7 @@ input,select{width:100%;min-height:60px;border:2px solid #617568;border-radius:1
 .estimate-breakdown li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e4bfc1;padding:8px 0}
 .estimate-breakdown strong{white-space:nowrap}
 details{margin-top:18px;border-top:2px solid var(--line);padding-top:12px}
-summary{min-height:60px;cursor:pointer;font-weight:bold;padding:10px 0;color:var(--green)}
+summary{min-height:48px;cursor:pointer;font-weight:bold;padding:8px 0;color:var(--green)}
 li{margin:10px 0}
 .source{margin-bottom:16px}
 .source a{font-weight:bold}
@@ -60,14 +58,22 @@ li{margin:10px 0}
 .empty{padding:24px;background:#fff;border:2px dashed #7b897b;border-radius:12px}
 [hidden]{display:none!important}
 #status{margin:14px 0;font-weight:bold}
-footer{border-top:2px solid var(--line);padding-top:22px}
 .skip{position:absolute;top:-100px;left:12px;background:#fff;padding:12px;z-index:5}
 .skip:focus{top:12px}
 .jump{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.jump a{border:2px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;min-height:60px}
+.jump a{border:2px solid var(--line);border-radius:12px;padding:12px;text-decoration:none;min-height:48px}
 .jump strong{display:block;color:var(--green)}
-@media(max-width:600px){:root{font-size:21px}.panel,.stay{padding:18px}.stay-head{display:block}.favorite{margin-bottom:10px}.facts,.jump{grid-template-columns:1fr}.actions>*{width:100%}h1{font-size:1.55rem}.toolbar button{flex:1;min-width:130px}header{padding:28px 18px}.filters label{min-width:100%}}
-@media print{header{background:#fff;color:#000}.toolbar,.filters,.favorite,.no-print{display:none!important}body{background:#fff;font-size:14px}.panel,.stay{break-inside:avoid;border:1px solid #aaa}a{color:#000}.stay[hidden]{display:none!important}.actions{display:none}}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 8px}
+.photo{padding:0;border:1px solid var(--line);overflow:hidden;background:#edf0e9;text-align:left;min-width:0}
+.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo span{display:block;padding:6px 9px;font-size:.82rem}
+.photo-note{font-size:.82rem;color:#455b50}
+dialog{width:min(960px,94vw);max-height:92vh;padding:14px;border:0;border-radius:14px;background:#fff;color:var(--ink)}
+dialog::backdrop{background:#000c}
+.photo-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+#large-photo{display:block;width:100%;max-height:70vh;object-fit:contain;background:#f1f3ef}
+@media(max-width:600px){:root{font-size:18px}.panel,.stay{padding:16px}.stay-head{display:block}.favorite{margin-bottom:10px}.facts,.jump{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.actions>*{width:100%}h1{font-size:1.5rem}.toolbar button{flex:1;min-width:130px}header{padding:22px 18px}.estimate{padding:14px}.estimate-total{font-size:1.5rem}}
+@media print{header{background:#fff;color:#000}.toolbar,.favorite,.no-print,dialog{display:none!important}body{background:#fff;font-size:14px}.panel,.stay{break-inside:avoid;border:1px solid #aaa}a{color:#000}.stay[hidden]{display:none!important}.actions{display:none}}
 </style>
 </head>
 <body>
@@ -83,17 +89,6 @@ footer{border-top:2px solid var(--line);padding-top:22px}
 <button id="show-favorites" aria-pressed="false">찜한 숙소만 보기</button>
 <button id="print">종이로 인쇄하기</button>
 </div>
-<section class="panel warning" aria-labelledby="before-title">
-<h2 id="before-title">예약 전, 이것만 꼭 확인하세요</h2>
-<p><strong>아직 예약 가능한 방과 2박 총금액은 확인되지 않았어요.</strong> 아래 5곳은 반려견 동반, 고기 굽기, 장작 불멍을 안내하는 숙소 후보입니다. 예약 사이트에서 <strong>3월 4일 입실 / 6일 퇴실 / 4명</strong>을 직접 선택해야 합니다.</p>
-<p><strong>강아지 몸무게와 견종 제한이 달라요.</strong> 비·강풍·산불 예방 조치로 불멍이 취소될 수 있습니다. 결제 전에 3월 이용 가능 여부를 숙소에 확인하세요.</p>
-</section>
-<section class="panel warning" aria-labelledby="estimate-title">
-<h2 id="estimate-title">빨간색 예상비용은 이렇게 계산했어요</h2>
-<p><strong>2027년 3월 4~6일 여행을 위한 참고 계산입니다. 그 날짜의 실제 판매가는 아닙니다.</strong> 날짜를 선택하지 않은 예약 안내의 표시 객실요금을 두 밤에 동일하게 적용했습니다. 특히 금요일 요금과 할인 조건에 따라 실제 금액은 달라질 수 있어요.</p>
-<p><strong>공통 기준: 성인 4명 + 7kg 미만 강아지 1마리 + 2박.</strong> 바비큐와 불멍은 3월 4일·5일 저녁에 각각 한 번씩, 모두 두 번 이용한다고 가정했습니다. 아래 강아지 확인칸을 바꿔도 이 비용 계산의 기준은 바뀌지 않습니다.</p>
-<p>객실료, 추가인원, 강아지, 바비큐, 기본 장작 비용을 포함합니다. <strong>고기·음료 등 장보기, 교통비, 수영장 온수, 별도 추가 침구·장작은 제외</strong>입니다. 바비큐나 불멍을 한 저녁만 하면 해당 1회 비용을 빼면 됩니다.</p>
-</section>
 <section class="panel" aria-labelledby="start-title">
 <h2 id="start-title">어떤 숙소부터 볼까요?</h2>
 <p>아래에서 마음에 드는 조건을 누르면 해당 숙소로 이동합니다. 순서는 시설 조건을 비교하기 위한 것이며, 후기 순위는 아닙니다.</p>
@@ -105,37 +100,16 @@ footer{border-top:2px solid var(--line);padding-top:22px}
 <a href="#stay-chagall"><strong>호수 전망과 스파가 좋다면</strong>샤갈의 애견 가능 객실 확인</a>
 </nav>
 </section>
-<section class="panel no-print" aria-labelledby="filter-title">
-<h2 id="filter-title">우리 강아지도 갈 수 있을까요?</h2>
-<p>선택 사항입니다. 몸무게와 마릿수를 넣으면 각 숙소에 안내가 표시됩니다. 견종과 객실별 제한은 따로 확인해야 합니다.</p>
-<div class="filters">
-<label>가장 무거운 강아지의 몸무게<input id="weight" type="number" min="0.1" max="100" step="0.1" placeholder="예: 6 (kg)"></label>
-<label>함께 가는 강아지 수<select id="dogs"><option value="1">1마리</option><option value="2">2마리</option><option value="3">3마리</option><option value="4">4마리</option><option value="5">5마리</option><option value="6">6마리</option><option value="7">7마리</option><option value="8">8마리</option></select></label>
-<button id="reset">입력 지우기</button>
-</div>
-<p><strong>시바견 · 진도견 · 프렌치불독은 댕댕이 숙소에서 입실 불가로 안내합니다.</strong></p>
-</section>
 <p id="status" role="status" aria-live="polite">숙소 5곳을 모두 보여드려요.</p>
 <div id="stays"></div>
 <noscript><section class="panel warning"><h2>브라우저로 열어주세요</h2><p>숙소 비교를 보려면 자바스크립트를 허용한 크롬, 엣지 또는 사파리에서 이 파일을 열어주세요.</p></section></noscript>
-<section class="panel" aria-labelledby="check-title">
-<h2 id="check-title">숙소에 물어볼 5가지</h2>
-<ol>
-<li>2027년 3월 4일부터 6일까지, 4명이 같은 객실에서 2박 가능한가요?</li>
-<li>우리 강아지의 견종, 몸무게, 마릿수로 이 객실에 입실할 수 있나요?</li>
-<li>2박 숙박비에 추가인원, 강아지, 침구, 바비큐, 장작을 모두 합치면 얼마인가요?</li>
-<li>3월에도 바비큐와 불멍을 할 수 있나요? 날씨나 산불 예방 때문에 못 하면 어떻게 되나요?</li>
-<li>침실·화장실·출입구에 계단이 있나요? 4명 모두 편하게 잘 침구가 있나요?</li>
-</ol>
-<p>루바·멍멍스테이·댕댕이의 확인한 객실은 대부분 <strong>기준 2명</strong>입니다. 4명이 가면 추가인원 요금이 붙을 수 있어요. 날짜 없는 최저가를 이번 여행의 요금으로 생각하면 안 됩니다.</p>
-</section>
-<footer>
-<p><strong>자료 확인일: 2026년 12월 16일.</strong> 운영 정책, 후기 수, 비용은 바뀔 수 있습니다. 아래 후기는 연결된 자료를 요약한 것으로, 직접 투숙한 후기가 아닙니다. 서로 다른 예약 사이트의 평점은 단순 비교하지 마세요.</p>
-<p>숙소 사진과 원문 후기, 예약 사이트는 인터넷 연결이 필요합니다. 이 파일에는 로그인이나 광고 추적 기능이 없습니다. 찜 목록은 현재 브라우저에만 저장되며 일부 파일 미리보기 앱에서는 저장되지 않을 수 있습니다.</p>
-<p><strong>가족에게 공유할 주소</strong><br><a href="https://sunwookim1002.github.io/gapyeong-family-stays/">https://sunwookim1002.github.io/gapyeong-family-stays/</a><br>이 주소를 보내면 누구나 로그인 없이 숙소 비교를 볼 수 있어요.</p>
-<p class="small">파일로 보내려면 <strong>gapyeong-stays-ko.html</strong>을 보내세요. 받는 분은 파일을 내려받아 브라우저로 열어야 합니다.</p>
-</footer>
 </main>
+<dialog id="photo-dialog" aria-labelledby="photo-title">
+<div class="photo-dialog-head"><strong id="photo-title">숙소 사진</strong><button id="close-photo" autofocus>닫기</button></div>
+<img id="large-photo" alt="">
+<p id="photo-error" hidden>사진을 불러오지 못했어요. 숙소의 원본 사진 페이지를 확인해주세요.</p>
+<a id="photo-source" target="_blank" rel="noopener noreferrer">원본 사진 페이지 · 새 창</a>
+</dialog>
 <script>
 'use strict';
 const stays=[
@@ -228,7 +202,7 @@ const stays=[
  why:'호수 풍경과 스파를 즐길 수 있고, 애견 가능 객실에는 개별 운동장이 있어요.',
  room:'레드Ⅰ·오렌지Ⅰ·옐로우Ⅰ 중 선택. 기준 2명·최대 4명. 현재 Ⅱ형 객실은 애견 불가로 표시돼요.',
  location:'가평군 청평면 호반로 1040',
- dog:'현재 검색에 노출된 예약 안내: 7kg 미만, 1마리. 추가 마릿수는 사전 승인 필요. 1마리당 1박 2만원.',
+ dog:'공식 홈페이지는 10kg 이하·최대 3마리, 예약 사이트는 7kg 미만·1마리로 안내해 차이가 있어요. 예약 채널과 해당 Ⅰ형 객실의 승인을 받으세요. 1마리당 2만원 안내의 1박 적용 여부도 확인하세요.',
  max:7,strict:true,count:1,extraAsk:true,
  bbq:'개별 그리들·전기그릴 또는 공동 숯불을 안내하는 자료가 있습니다. 4명 요금과 기구를 재확인하세요.',
  fire:'현재 애견 가능 객실명에 불멍이 표시됩니다. 예전 블로그의 2만원은 2027년 확정 요금이 아니에요.',
@@ -248,6 +222,38 @@ const stays=[
  ]
 }
 ];
+const galleries={
+ mung:{credit:'한국관광공사 대한민국 구석구석',source:'https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=25a9592a-0cd0-4e27-8196-c8fc5d0585c5',photos:[
+ ['https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c7f4716d-5dad-4684-8bcc-53de764475cf','대표 사진 1'],
+ ['https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1f22fe83-45c5-487a-8e6f-ce005ac0344e','대표 사진 2'],
+ ['https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=ee6b882f-fb67-459d-9e22-1603d74b7ba0','대표 사진 3'],
+ ['https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b9ec72d6-6552-43d1-9f7a-fbf0a01c114c','대표 사진 4']
+ ]},
+ ruba:{credit:'여기어때 숙소 등록 사진',source:'https://www.yeogi.com/domestic-accommodations/89927',photos:[
+ ['https://image.withstatic.com/property/2026/08/12/d6/d68aab6ed5ac470dbc397fae90c0c452.jpg','대표 사진 1'],
+ ['https://image.withstatic.com/property/2026/08/12/2a/2a980d3e94c04143a08c6c1e305ff5ce.jpg','대표 사진 2'],
+ ['https://image.withstatic.com/property/2026/08/12/3a/3a4dd2dffd22451ba89fdc472478e873.jpg','대표 사진 3'],
+ ['https://image.withstatic.com/property/2026/08/12/86/861c3cc5f54c42218fd2ad37d4227603.jpg','대표 사진 4']
+ ]},
+ meong:{credit:'여기어때 숙소 등록 사진',source:'https://www.yeogi.com/domestic-accommodations/90422',photos:[
+ ['https://image.withstatic.com/giant/2026/05/10/a8/a8a8e0ba310142a2bae332903e627d62.jpg','대표 사진 1'],
+ ['https://image.withstatic.com/giant/2026/05/10/b5/b599fca92b0e4582b618941afa38b35f.jpg','대표 사진 2'],
+ ['https://image.withstatic.com/giant/2026/05/10/6d/6d41671b11444a2fa58af63606f205e6.jpg','대표 사진 3'],
+ ['https://image.withstatic.com/giant/2026/05/10/07/070ec8b1dead4c77aa1926d1bc75bf24.jpg','대표 사진 4']
+ ]},
+ daeng:{credit:'여기어때 숙소 등록 사진',source:'https://www.yeogi.com/domestic-accommodations/85574',photos:[
+ ['https://image.withstatic.com/property/2025/07/29/af/af9c6af0446c4f20a09a06b8eae130fa.jpg','대표 사진 1'],
+ ['https://image.withstatic.com/property/2025/07/29/b0/b0ca55ad0a574ad59dc10f1d0e3a7283.jpg','대표 사진 2'],
+ ['https://image.withstatic.com/property/2025/07/29/a8/a84e429c4dbd429da2199afa1264c4c9.jpg','대표 사진 3'],
+ ['https://image.withstatic.com/property/2025/07/29/17/1732453b2aab41eab3b955da5694bf72.jpg','대표 사진 4']
+ ]},
+ chagall:{credit:'샤갈 펜션 공식 홈페이지',source:'https://chagallspapension.co.kr/',photos:[
+ ['https://bookingplay-media.s3.amazonaws.com/room_images/2026/04/10/WQcG7ZtjEkPX.jpg','레드Ⅰ 사진 1'],
+ ['https://bookingplay-media.s3.amazonaws.com/room_images/2026/04/10/uRfgwe4oBJ81.jpg','레드Ⅰ 사진 2'],
+ ['https://bookingplay-media.s3.amazonaws.com/room_images/2026/04/10/2lX5kwuxc7Z0.jpg','레드Ⅰ 사진 3'],
+ ['https://bookingplay-media.s3.amazonaws.com/room_images/2026/04/10/wjqDUIWMHm1R.jpg','레드Ⅰ 사진 4']
+ ]}
+};
 let saved=new Set(),onlySaved=false,enlarged=false;
 try{const value=JSON.parse(localStorage.getItem('gapyeong-favorites-ko-v1')||'[]');if(Array.isArray(value))saved=new Set(value.filter(id=>stays.some(s=>s.id===id)));}catch{}
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -278,13 +284,10 @@ function estimateMarkup(s){
  <a href="${link(s.sources.find(src=>src[1].includes(s.id==='chagall'?'/3011071':s.id==='mung'?'/10051853':'yeogi.com'))[1])}" target="_blank" rel="noopener noreferrer">계산에 사용한 표시 객실요금 확인 · 새 창</a>
  </div></details></section>`;
 }
-function fit(s){
- const raw=document.getElementById('weight').value,w=Number(raw),n=Number(document.getElementById('dogs').value);
- if(n>s.count)return s.extraAsk?'추가 강아지는 숙소의 사전 승인이 필요해요.':'안내된 최대 마릿수를 넘어요.';
- if(raw&&w>0&&s.max!==null&&(s.strict?w>=s.max:w>s.max))return s.special?'일반동 몸무게 제한을 넘어요. 스페셜동 가능 여부를 문의하세요.':'안내된 몸무게 제한을 넘어요.';
- if(s.id==='daeng')return '몸무게·마릿수 외에 시바견·진도견·프렌치불독 제한을 확인하세요.';
- if(s.id==='mung')return '대형견도 독채에서 고려 가능해요. 해당 객실 승인을 받으세요.';
- return raw&&w>0?'안내된 몸무게·마릿수 범위예요. 예약 전 승인을 받으세요.':'강아지 몸무게와 마릿수를 확인해 주세요.';
+function galleryMarkup(s){
+ const g=galleries[s.id];
+ return `<div class="gallery" aria-label="${esc(s.name)} 사진 4장">${g.photos.map(([url,caption],i)=>`<button class="photo" data-stay="${s.id}" data-photo="${i}" aria-label="${esc(s.name)} ${esc(caption)} 크게 보기"><img src="${link(url)}" alt="${esc(s.name)} ${esc(caption)}" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>${esc(caption)} · 확대</span></button>`).join('')}</div>
+ <p class="photo-note">사진을 누르면 크게 볼 수 있어요. 출처: <a href="${link(g.source)}" target="_blank" rel="noopener noreferrer">${esc(g.credit)}</a><br>숙소 대표 사진으로 예약 객실·3월 풍경과 다를 수 있어요. 수영장 등 계절 시설은 운영 확인이 필요해요.</p>`;
 }
 function render(){
  document.getElementById('stays').innerHTML=stays.map((s,i)=>`
@@ -292,7 +295,8 @@ function render(){
  <div class="stay-head"><div><div class="number">숙소 ${i+1} · 전체 5곳</div><h2 id="title-${s.id}">${esc(s.name)}</h2></div>
  <button class="favorite" data-id="${s.id}" aria-pressed="${saved.has(s.id)}" aria-label="${esc(s.name)} ${saved.has(s.id)?'찜 해제':'찜하기'}">${saved.has(s.id)?'찜했어요':'이 숙소 찜하기'}</button></div>
  <span class="badge">${esc(s.tag)}</span><span class="badge neutral">4명 정원 충족 객실 있음</span>
- <p><strong>${esc(s.why)}</strong></p><p class="badge caution" data-fit="${s.id}">${esc(fit(s))}</p>
+ <p><strong>${esc(s.why)}</strong></p>
+ ${galleryMarkup(s)}
  ${estimateMarkup(s)}
  <div class="facts"><div class="fact"><strong>강아지 입실 조건</strong>${esc(s.dog)}</div><div class="fact"><strong>4명이 지낼 객실</strong>${esc(s.room)}</div>
  <div class="fact"><strong>고기 굽기</strong>${esc(s.bbq)}</div><div class="fact"><strong>장작 불멍</strong>${esc(s.fire)}</div></div>
@@ -310,6 +314,17 @@ function render(){
  document.querySelector('.jump').closest('section').hidden=onlySaved;
 }
 document.getElementById('stays').addEventListener('click',event=>{
+ const photo=event.target.closest('button[data-photo]');
+ if(photo){
+  const s=stays.find(s=>s.id===photo.dataset.stay),g=galleries[s.id],[url,caption]=g.photos[Number(photo.dataset.photo)];
+  document.getElementById('photo-title').textContent=`${s.name} · ${caption}`;
+  const image=document.getElementById('large-photo');
+  document.getElementById('photo-error').hidden=true;image.hidden=false;
+  image.onerror=()=>{image.hidden=true;document.getElementById('photo-error').hidden=false;};
+  image.referrerPolicy='no-referrer';image.alt=`${s.name} ${caption}`;image.src=url;
+  document.getElementById('photo-source').href=g.source;
+  document.getElementById('photo-dialog').showModal();return;
+ }
  const button=event.target.closest('button[data-id]');if(!button)return;
  const id=button.dataset.id;saved.has(id)?saved.delete(id):saved.add(id);
  try{localStorage.setItem('gapyeong-favorites-ko-v1',JSON.stringify([...saved]));}catch{}
@@ -324,13 +339,15 @@ document.getElementById('show-favorites').addEventListener('click',event=>{
  event.currentTarget.textContent=onlySaved?'전체 숙소 보기':'찜한 숙소만 보기';render();
 });
 document.getElementById('text-size').addEventListener('click',event=>{
- enlarged=!enlarged;document.documentElement.style.fontSize=enlarged?'27px':'';
+ enlarged=!enlarged;document.documentElement.style.fontSize=enlarged?'22px':'';
  event.currentTarget.setAttribute('aria-pressed',String(enlarged));event.currentTarget.textContent=enlarged?'기본 글씨로 보기':'글씨 더 크게';
 });
-function updateFit(){document.querySelectorAll('[data-fit]').forEach(el=>{el.textContent=fit(stays.find(s=>s.id===el.dataset.fit));});}
-document.getElementById('weight').addEventListener('input',updateFit);
-document.getElementById('dogs').addEventListener('change',updateFit);
-document.getElementById('reset').addEventListener('click',()=>{document.getElementById('weight').value='';document.getElementById('dogs').value='1';updateFit();});
+document.getElementById('close-photo').addEventListener('click',()=>document.getElementById('photo-dialog').close());
+document.getElementById('stays').addEventListener('error',event=>{
+ if(event.target.matches('.photo img')){
+  event.target.hidden=true;event.target.nextElementSibling.textContent='사진 연결 확인 · 원본 보기';
+ }
+},true);
 document.getElementById('print').addEventListener('click',()=>window.print());
 let printDetails=[];
 window.addEventListener('beforeprint',()=>{printDetails=[...document.querySelectorAll('details')].map(el=>[el,el.open]);printDetails.forEach(([el])=>el.open=true);});
